@@ -31,3 +31,7 @@ Fit the initial model to the curated literature records and use its predictions 
 2. Predict $R_{5C}$ at 25 °C with the final model. Rank the distinct candidates within each of the ten lithium-salt systems, retaining up to 100,000 per system. This produces a set of 579,014 candidates for subsequent screening and analysis.
 3. Identify the top 1% by predicted $R_{5C}$ within the retained set. Compare the frequencies of component classes and combinations in this group with their frequencies in the full retained set.
 4. Compare predictions with experimental $R_{5C}$ for six formulations spanning different predicted retention ranges. Among these, FDT-P Ele (FEC, DMC, TMM and LiPF₆) achieved the highest measured $R_{5C}$ (72.11%) and was selected for further full-cell evaluation.
+
+## Worked example
+
+[Follow FDT-P Ele from six-slot encoding to full-cell validation](docs/worked-example.md).
